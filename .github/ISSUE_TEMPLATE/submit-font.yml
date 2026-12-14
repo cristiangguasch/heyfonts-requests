@@ -1,0 +1,81 @@
+name: Submit a font
+description: Add your free font to Hey Fonts. We review submissions within 48 hours.
+title: "Submit: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your font. Fill in what you can; we read the license, characters, languages and OpenType features from the files ourselves.
+
+        **This issue is public.** Don't put private contact details here. If you'd rather not use GitHub, email hello@heyfonts.com instead.
+  - type: input
+    id: font_name
+    attributes:
+      label: Font name
+      placeholder: Zayttan
+    validations:
+      required: true
+  - type: input
+    id: designer
+    attributes:
+      label: Designer or foundry
+      description: As it should be credited on the font page.
+      placeholder: Glorytype
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - serif
+        - sans-serif
+        - slab-serif
+        - script
+        - display
+        - handwritten
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: License
+      description: What people may do with this download.
+      options:
+        - ofl (SIL Open Font License)
+        - apache (Apache License)
+        - public-domain
+        - creative-commons (commercial use allowed)
+        - creative-commons-nc (non-commercial)
+        - free-commercial (free for commercial use, own license)
+        - personal-only (personal use only)
+        - Other (explain below)
+    validations:
+      required: true
+  - type: input
+    id: download_url
+    attributes:
+      label: Download link (ZIP)
+      description: A direct link to the ZIP with the font files and the license file, e.g. from your site, Google Drive, Dropbox or a GitHub release. GitHub can't attach files over 25 MB.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: commercial_url
+    attributes:
+      label: Where to buy a commercial license (optional)
+      description: For personal-use downloads, so people can buy the full license from you.
+      placeholder: https://
+  - type: textarea
+    id: notes
+    attributes:
+      label: Description and usage notes (optional)
+      description: A short description for the font page, and anything about the license we should know. You can drag in a preview image (1200×675).
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Rights
+      options:
+        - label: I'm the designer of this font, or I'm allowed to distribute it under the license above.
+          required: true

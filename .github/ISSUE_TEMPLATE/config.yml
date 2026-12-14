@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Send a DMCA notice (private, by email)
+    url: https://www.heyfonts.com/dmca
+    about: Formal copyright notices go by email so your details stay private. The page says what to include.
+  - name: Ask a question or suggest an idea
+    url: https://github.com/cristiangguasch/heyfonts-requests/discussions
+    about: Questions, font requests and feedback about Hey Fonts.
+  - name: API and MCP server
+    url: https://github.com/cristiangguasch/heyfonts-mcp
+    about: Docs for the JSON API and the MCP server for AI assistants.
