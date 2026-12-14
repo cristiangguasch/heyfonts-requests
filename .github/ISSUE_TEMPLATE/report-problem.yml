@@ -8,7 +8,7 @@ body:
       value: |
         Use this to fix a font's listing. **This issue is public.**
 
-        Is the font yours and listed without your permission? You can ask here to have it updated or removed, or send a formal DMCA notice by email to hello@heyfonts.com, which keeps your details private. See [heyfonts.com/dmca](https://www.heyfonts.com/dmca).
+        Is the font yours and you want it removed? Use [Take down a font](https://github.com/cristiangguasch/heyfonts-requests/issues/new?template=takedown.yml) instead, or send a formal DMCA notice by email to hello@heyfonts.com, which keeps your details private. See [heyfonts.com/dmca](https://www.heyfonts.com/dmca).
   - type: input
     id: font_url
     attributes:
@@ -25,7 +25,6 @@ body:
         - The license or commercial-use answer is wrong
         - The designer credit is wrong
         - I'm the designer and want it updated
-        - I'm the designer and want it removed
         - The download is broken or the files are wrong
         - It's a duplicate of another font
         - Something else

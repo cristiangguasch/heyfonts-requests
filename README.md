@@ -20,11 +20,21 @@ No GitHub account? Email hello@heyfonts.com with the same details.
 
 **[Report a problem →](https://github.com/cristiangguasch/heyfonts-requests/issues/new?template=report-problem.yml)**
 
-For a wrong license or commercial-use answer, a wrong designer credit, a broken download or a duplicate. Designers can also ask here for their font to be updated or removed.
+For a wrong license or commercial-use answer, a wrong designer credit, a broken download or a duplicate. Designers can also ask here for their font's listing to be updated.
+
+## Take down a font
+
+**[Take down a font →](https://github.com/cristiangguasch/heyfonts-requests/issues/new?template=takedown.yml)**
+
+For designers, foundries and people acting for them who want a font removed. Give each font's page on heyfonts.com and a page that shows the font is yours, such as your site or store page. We usually remove it within 1–3 business days and close the issue with the `removed` label.
 
 ## Copyright (DMCA) notices
 
-Formal DMCA notices go **by email to hello@heyfonts.com**, not here: they need your contact details and a signed statement, and issues are public. What to include: [heyfonts.com/dmca](https://www.heyfonts.com/dmca).
+Formal DMCA notices go **by email to hello@heyfonts.com**, not here: they need your contact details and a signed statement, and issues are public. What to include: [heyfonts.com/dmca](https://www.heyfonts.com/dmca). A takedown issue above is the quicker route if you don't mind it being public.
+
+## From an AI assistant
+
+With the [Hey Fonts MCP server](https://github.com/cristiangguasch/heyfonts-mcp) connected, you can ask your assistant to submit a font or take one down. Its `submit_font` and `request_takedown` tools fill in the form here for you; you check it and press **Create** on GitHub. Nothing is sent until you do.
 
 ## Questions and ideas
 
@@ -34,7 +44,7 @@ Ask questions, request a kind of font or suggest a feature in [Discussions](http
 
 | Label | Means |
 | --- | --- |
-| `submission` / `report` | New, not looked at yet |
+| `submission` / `report` / `takedown` | New, not looked at yet |
 | `in-review` | We're checking the files and license |
 | `needs-info` | Waiting for you: see the last comment |
 | `published` | Live on heyfonts.com (closed) |

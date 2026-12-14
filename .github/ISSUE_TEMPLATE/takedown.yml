@@ -1,0 +1,71 @@
+name: Take down a font
+description: You're the designer or rights holder and want a font removed from Hey Fonts. Usually done within 1–3 business days.
+title: "Takedown: "
+labels: ["takedown"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this if a font of yours is on Hey Fonts and you want it removed. **This issue is public**, so don't put private contact details here.
+
+        Would you rather keep it private, or do you need a formal DMCA notice? Email hello@heyfonts.com instead. [heyfonts.com/dmca](https://www.heyfonts.com/dmca) says what to include.
+
+        Only want the license, credit or files corrected? [Report a problem](https://github.com/cristiangguasch/heyfonts-requests/issues/new?template=report-problem.yml) instead.
+  - type: textarea
+    id: font_urls
+    attributes:
+      label: Font pages
+      description: The address of each font on heyfonts.com, one per line.
+      placeholder: https://www.heyfonts.com/script/zayttan-font/
+    validations:
+      required: true
+  - type: input
+    id: rights_holder
+    attributes:
+      label: Designer or foundry
+      description: The name the font is published under.
+      placeholder: Glorytype
+    validations:
+      required: true
+  - type: dropdown
+    id: relationship
+    attributes:
+      label: Who are you?
+      options:
+        - I'm the designer
+        - I work for the foundry
+        - I'm authorized to act for the designer or foundry
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Why should it come down?
+      options:
+        - It was listed without my permission
+        - The license changed and it's no longer free to share
+        - I no longer distribute this font
+        - It's someone else's font listed under another name
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: proof_url
+    attributes:
+      label: Where you publish the font
+      description: A page that shows the font is yours, e.g. your site, store page or foundry profile. It helps us act quickly.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details (optional)
+      description: Anything else we should know, e.g. where people can get the font now.
+  - type: checkboxes
+    id: statement
+    attributes:
+      label: Statement
+      options:
+        - label: I'm the rights holder of these fonts or authorized to act for them, and the information above is accurate.
+          required: true
